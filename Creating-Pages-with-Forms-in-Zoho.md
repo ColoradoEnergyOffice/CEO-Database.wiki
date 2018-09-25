@@ -12,3 +12,5 @@ The user must pass parameters from the stateless lookup form to the Zoho Page. I
 These parameters are called via the URL link called by the submission of the stateless form. The format for calling parameters is: https://app.zohocreator.com/ryanharry/ceo-database/#Page:[PageName]?[Parameter1]=[Parameter1Value]&[Parameter2]=[Parameter2Value]...
 
 [Parameter1], [Parameter2], ... are the parameters defined in the Zoho Page as described above. [Parameter1Value], [Parameter2Value],... are lookup values from the stateless form copied into the URL.
+
+More to come...my brain hurts.
